@@ -1,4 +1,9 @@
-# Smart Recipe Generator
+# Smart Recipe Generator - https://smartrecipegen-paavas.vercel.app
+
+## Brief write-up
+My approach for the Smart Recipe Generator was to create a seamless, AI-driven user experience. The core of the application leverages Google's Gemini API for two critical tasks: first, the Vision model processes user-uploaded images to accurately identify available ingredients. This eliminates manual data entry and provides an intuitive starting point for the user.
+
+Second, this structured list of ingredients, combined with any user-selected dietary preferences, is used to construct a detailed prompt for Gemini's text generation model. This generates a complete, context-aware recipe on the go, complete with instructions, nutritional estimates, and smart substitution suggestions.
 
 A modern web application that leverages AI to suggest recipes based on available ingredients, featuring image-based ingredient detection and personalized recipe recommendations.
 
